@@ -13,6 +13,7 @@ import {
 const TITLE = "Ahmed Salah Bube | Full Stack Engineer";
 const DESC =
   "Full Stack Engineer in Mogadishu specializing in Frappe/ERPNext and PHP backends, REST APIs, and enterprise platforms for education and business.";
+const SITE_URL = "https://asbube.vercel.app/";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -22,10 +23,13 @@ export const Route = createFileRoute("/")({
       { property: "og:title", content: TITLE },
       { property: "og:description", content: DESC },
       { property: "og:type", content: "website" },
+      { property: "og:url", content: SITE_URL },
+      { property: "og:site_name", content: "Ahmed Salah Bube" },
       { name: "twitter:card", content: "summary" },
       { name: "twitter:title", content: TITLE },
       { name: "twitter:description", content: DESC },
     ],
+    links: [{ rel: "canonical", href: SITE_URL }],
   }),
   component: Index,
 });

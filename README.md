@@ -68,3 +68,4 @@ backend of its own. Set `VITE_ASK_ENDPOINT` at build time to a URL that accepts
 `{"error": "..."}`. While it is unset the form reports that AI is not
 configured. `VITE_*` values are baked into the bundle at build time, so put the
 provider API key behind that endpoint — never in this repo.
+
